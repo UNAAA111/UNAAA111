@@ -7,6 +7,7 @@ I'm Umar, a cybersecurity student. I like the part that comes after something go
 | exhibit | what it does |
 |---|---|
 | [**mft-hunter**](https://github.com/UNAAA111/mft-hunter) | Reads an NTFS `$MFT`, rebuilds the timeline and flags timestomping, hidden streams and deleted malware |
+| [**evtx-hunter**](https://github.com/UNAAA111/evtx-hunter) | Finds attacker activity in Windows event logs and maps it to MITRE ATT&CK |
 | [**Word-Symbol-blocker**](https://github.com/UNAAA111/Word-Symbol-blocker) | Watches the Windows clipboard and strips blocked words before they are pasted |
 | [**MCQs-Test-Generator**](https://github.com/UNAAA111/MCQs-Test-Generator) | Turns PDF, Word, image or text MCQs into an offline browser quiz |
 
